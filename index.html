@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Telgrammus</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <div class="w-full flex flex-col gap-y-0.5 mb-4 md:flex-row md:items-baseline md:flex-wrap md:gap-x-1 mt-3 md:my-2" style="display: flex;gap: 50px;">
+    <div class="t-subtitle6 text-textPrimary lg:t-headline5" id="name_coin"></div>
+    <div class="inline space-x-1">
+      <span class="t-subtitle2 text-textPrimary md:t-subtitle1 lg:t-headline5" id="coin_price"></span>
+    </div>
+  </div>
+  <div class="chart-time-intervals" style="padding: 10px 0px;">
+    <button title="1 минута" class="button" id="1m">
+      <span class="chart-button-text" >1M</span>
+    </button>
+    <button title="5 минут" class="button" id="5m">
+      <span class="chart-button-text">5M</span>
+    </button>
+    <button title="15 минут" class="button" id="15m">
+      <span class="chart-button-text">15M</span>
+    </button>
+    <button title="30 минут" class="button" id="30m">
+      <span class="chart-button-text">30M</span>
+    </button>
+    <button title="1 час" class="button" id="1h">
+      <span class="chart-button-text">1H</span>
+    </button>
+    <button title="5 часов" class="button" id="2h">
+      <span class="chart-button-text">2H</span>
+    </button>
+    <button title="День" class="button" id="1d">
+      <span class="chart-button-text">1D</span>
+    </button>
+  </div>
+  <canvas id="chart" width="800" height="400"></canvas>
+  
+  <div id="sec">
+    <!-- <div class="coins">
+      <div class="box">BTCUSDT</div>
+      <div class="price">$97516.5</div>
+    </div> -->
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="index.js"></script>
+</body>
+</html>
